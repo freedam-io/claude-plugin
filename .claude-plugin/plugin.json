@@ -15,7 +15,7 @@
   "privacyPolicyUrl": "https://freedam.io/privacy",
   "termsOfServiceUrl": "https://freedam.io/terms",
   "license": "MIT",
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "keywords": [
     "digital asset management",
     "dam",

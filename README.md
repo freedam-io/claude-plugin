@@ -1,4 +1,4 @@
-<img src="logo.png" width="96" height="96" alt="Freedam logo">
+<img src=".claude-plugin/icon.png" width="96" height="96" alt="Freedam logo">
 
 # Freedam plugin for Claude
 
