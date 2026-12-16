@@ -1,3 +1,5 @@
+<img src="logo.png" width="96" height="96" alt="Freedam logo">
+
 # Freedam plugin for Claude
 
 [Freedam](https://freedam.io) is a digital asset management system: a library of images, videos and documents with metadata, collections, usage rights, a brand guide and share links.
