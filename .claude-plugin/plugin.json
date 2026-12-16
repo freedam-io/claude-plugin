@@ -1,0 +1,27 @@
+{
+  "name": "freedam",
+  "displayName": "Freedam",
+  "version": "1.0.0",
+  "description": "Search, organize, import and share the assets of a Freedam library, check them against the brand rules and their usage rights, read the brand guide, and propose workspace configuration changes for an administrator to approve.",
+  "author": {
+    "name": "Freedam",
+    "email": "hello@freedam.io",
+    "url": "https://freedam.io"
+  },
+  "homepage": "https://freedam.io/developers/mcp",
+  "repository": "https://github.com/freedam-io/claude-plugin",
+  "documentationUrl": "https://freedam.io/developers/mcp",
+  "supportUrl": "https://freedam.io/contact",
+  "privacyPolicyUrl": "https://freedam.io/privacy",
+  "termsOfServiceUrl": "https://freedam.io/terms",
+  "license": "MIT",
+  "icon": "./logo.png",
+  "keywords": [
+    "digital asset management",
+    "dam",
+    "brand guide",
+    "usage rights",
+    "images",
+    "video"
+  ]
+}

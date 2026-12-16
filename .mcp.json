@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "freedam": {
+      "type": "http",
+      "url": "https://freedam.io/mcp"
+    }
+  }
+}
